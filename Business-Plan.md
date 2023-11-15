@@ -9,7 +9,7 @@ For one, traditional delivery vehicles, like trucks and cars, pose a risk to pub
     Second, how will this startup integrate with the already existing delivery industry? RJMM Tech isn’t looking to uproot the industry - only to supplement it by giving companies a cheap and reliable method of shipping.
 
 # External Opportunities
-    The US Small Business Administration has an investment capital program that enables small businesses, like the mobile fuel cell company Falcon Fuel Cells, to secure funding. [4] The program matches the amount of capital granted to the company by other investors, so it would be necessary to combine that program with an investment firm like Empede Capital or Covenant Venture Capital, both of which have invested in drone delivery company Zipline International Inc. in the past. [5][6]
+The US Small Business Administration has an investment capital program that enables small businesses, like the mobile fuel cell company Falcon Fuel Cells, to secure funding. [4] The program matches the amount of capital granted to the company by other investors, so it would be necessary to combine that program with an investment firm like Empede Capital or Covenant Venture Capital, both of which have invested in drone delivery company Zipline International Inc. in the past. [5][6]
 
 # Team
 ### Monir Ahmad
