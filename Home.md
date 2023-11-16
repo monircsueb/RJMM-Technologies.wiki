@@ -1,7 +1,6 @@
-### ## **Welcome to RJMM Technologies**
-Company Name
+### ## **RJMM Technologies**
 
-RJMM Technologies
+OUR VISION
 
 Long-Term Vision Statement
 
