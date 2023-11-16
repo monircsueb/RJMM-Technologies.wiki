@@ -1,2 +1,2 @@
-### ## **Welcome to Group #8 Home page!**
+### ## **Business Plan**
 Home Group #8
