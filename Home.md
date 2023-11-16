@@ -1,2 +1,2 @@
-### ## **Welcome to the getting-started-with-github wiki!**
+### ## **Welcome to Group #8 Home page!**
 Home Group #8
