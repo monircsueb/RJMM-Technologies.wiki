@@ -1,4 +1,4 @@
-### ## **Business Plan**
+### ## **Welcome to RJMM Technologies**
 Company Name
 
 RJMM Technologies
