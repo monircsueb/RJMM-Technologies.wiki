@@ -19,11 +19,17 @@ Key Result 2: Implement an Online Feedback Mechanism to Gather Customer Preferen
 
 Experiment Plan:
 Step 1: We will create a feedback mechanism, like a survey or feedback form, to gather customer preferences and demands for items in our delivery service.
+
 Step 2: To ensure participation, we will promote the feedback mechanism through our website, email newsletters, and social media platforms.
+
 Step 3: Once we start receiving customer feedback, we will carefully analyze it to identify preferences and demands. We will categorize the feedback based on product type or category.
+
 Step 4: Using the analysis results, we will selectively choose items that align with what our customers want.
+
 Step 5: We may explore partnerships with suppliers to acquire these selected items. Source them through channels.
+
 Step 6: Once the new items are available for delivery, we will introduce them to our customers. Promote them as additions to our service.
+
 Step 7: Throughout this process, we will continuously monitor sales. Gather customer feedback about their satisfaction with the added items. This ongoing assessment allows us to make improvements based on their experiences.
 
 
