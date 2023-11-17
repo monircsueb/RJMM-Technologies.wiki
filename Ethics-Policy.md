@@ -30,9 +30,11 @@ and a co-founder of the Black AI community. Her extensive work in addressing bia
 
 
 
+
 Brad Smith
 
 Brad Smith, the President of Microsoft, is widely acknowledged as a figure in the  technology industry. We consider him an excellent fit for our board due to his commitment to transparency, accountability, and responsible AI, which perfectly align with our core values. Mr. Smith's expertise in technology governance and Microsofts ongoing efforts in promoting AI make him an ideal candidate for this position. His inclusion on the board would give us insights into ethical technology development. Ensure that our company maintains a strong ethical foundation.
+
 
 
 
