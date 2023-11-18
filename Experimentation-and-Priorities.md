@@ -35,7 +35,7 @@ Step 7: Throughout this process, we will continuously monitor sales. Gather cust
 
 
 
-## Objective: Beat the Fastest Real-world Drone Delivery Time of 2 minutes and 47 seconds
+# ## Objective: Beat the Fastest Real-world Drone Delivery Time of 2 minutes and 47 seconds
 
 **Key Result 1: Streamline Payload Handling for Efficiency**
 
