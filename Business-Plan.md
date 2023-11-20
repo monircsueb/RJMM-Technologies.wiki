@@ -9,7 +9,7 @@ For one, traditional delivery vehicles, like trucks and cars, pose a risk to pub
     Second, how will this startup integrate with the already existing delivery industry? RJMM Tech isn’t looking to uproot the industry - only to supplement it by giving companies a cheap and reliable method of shipping.
 
 # External Opportunities
-The US Small Business Administration has an investment capital program that enables small businesses, like the mobile fuel cell company Falcon Fuel Cells, to secure funding. [4] The program matches the amount of capital granted to the company by other investors, so it would be necessary to combine that program with an investment firm like Empede Capital or Covenant Venture Capital, both of which have invested in drone delivery company Zipline International Inc. in the past. [5][6]
+The US Small Business Administration has an investment capital program that enables small businesses, like the mobile fuel cell company Falcon Fuel Cells, to secure funding. [3] The program matches the amount of capital granted to the company by other investors, so it would be necessary to combine that program with an investment firm like Empede Capital or Covenant Venture Capital, both of which have invested in drone delivery company Zipline International Inc. in the past. [4][5]
 
 # Team
 ### Monir Ahmad
@@ -19,14 +19,14 @@ Monir Ahmad currently works as an Embedded Software Developer at Vizio. Prior to
 Rajvir Kaur is a versatile and dedicated scholar whose academic journey reflects a profound commitment to education and diverse interests. Originally from India, she obtained a Bachelor's degree with a major in Physics, Chemistry, and Mathematics, providing a solid foundation for her intellectual pursuits. Subsequently, she earned a Master's degree in Physics from an esteemed institution in India before embarking on a new path by attaining an Associate degree in Computer Science from Ohlone College. Rajvir has also enriched her journey with valuable teaching experience in India, where she has imparted her knowledge and passion for the sciences to others. Currently, she is pursuing her Bachelor's degree in Computer Science at California State University, East Bay, showcasing her adaptability and relentless passion for knowledge acquisition across various disciplines.
 
 ### Justin Dodemaide
-Justin Dodemaide is a Computer Science student at CSU East Bay. He transferred from Chabot College with an AS in Mathematics.
+Justin Dodemaide is a Computer Science student at CSU East Bay. He transferred from Chabot College with an AS in Mathematics, and is currently pursuing a career in web development and embedded programming.
 
 ### Mahima Shankar
 Mahima transferred from Diablo Valley College with an AS in Computer Science. She is currently a student at CSU East Bay, majoring in Computer Science and is passionately pursuing a career in both web development and game design.
 
 # Strategy
 ## Case Study: Google's Project Wing
-In 2012, Google’s parent company, Alphabet Inc., set out to explore the capabilities of drone deliveries. The first experiment they designed involved using drones to bring defibrillators to people having a heart attack. They quickly learned that developing safe and reliable drones was already a difficult task, and that integrating them into emergency services would be too large a challenge. They pivoted their focus to transport of small packages, where the speed of delivery was a large factor. In 2014, they successfully delivered several small items to remote areas in rural Queensland. In 2016, they conducted what was, at the time, the largest drone delivery test in the US. The goal was to study aviation electronics, handling deliveries at busy times, keeping fragile and temperature sensitive cargo safe, and consumer reactions. The experiment was conducted at Virginia Tech, where they worked alongside Chipotle to make deliveries to nearby students and staff. In 2017, they focused on delivering packages directly to consumer yards, developing their navigation technologies. Since 2018, they have become an independent Alphabet business, operating on 3 continents, and they are continuing to learn how drone delivery “might be useful in people’s everyday lives by transporting meals, groceries, medicine, and even spare car parts in the event of a breakdown.” [3]
+In 2012, Google’s parent company, Alphabet Inc., set out to explore the capabilities of drone deliveries. The first experiment they designed involved using drones to bring defibrillators to people having a heart attack. They quickly learned that developing safe and reliable drones was already a difficult task, and that integrating them into emergency services would be too large a challenge. They pivoted their focus to transport of small packages, where the speed of delivery was a large factor. In 2014, they successfully delivered several small items to remote areas in rural Queensland. In 2016, they conducted what was, at the time, the largest drone delivery test in the US. The goal was to study aviation electronics, handling deliveries at busy times, keeping fragile and temperature sensitive cargo safe, and consumer reactions. The experiment was conducted at Virginia Tech, where they worked alongside Chipotle to make deliveries to nearby students and staff. In 2017, they focused on delivering packages directly to consumer yards, developing their navigation technologies. Since 2018, they have become an independent Alphabet business, operating on 3 continents, and they are continuing to learn how drone delivery “might be useful in people’s everyday lives by transporting meals, groceries, medicine, and even spare car parts in the event of a breakdown.” [6]
 
 Based on Wing’s business trajectory, we are able to develop objectives and key results for our business:
 
@@ -45,3 +45,16 @@ Key Result 2: Implement online feedback mechanisms to gather customer preference
 
 # Slogan
 “From the sky to your door”
+
+## Works Cited
+1. Gordon McKernan Injury Attorneys. "5 Delivery Truck Accident Statistics You Should Know", April 12, 2023. https://www.getgordon.com/blog/5-delivery-truck-accident-statistics-you-should-know/#:~:text=In%20the%20same%20period%2C%20crashes,1%2C082%20crashes%20and%2074%20fatalities.
+
+2. M. Joselow. "Delivery Vehicles Increasing Choke Cities with Pollution", Scientific American, January 10, 2020. https://www.scientificamerican.com/article/delivery-vehicles-increasingly-choke-cities-with-pollution/#:~:text=Under%20this%20%E2%80%9Cbusiness%20as%20usual,for%20each%20passenger%20every%20day.
+
+3. U.S. Small Business Administration, "SBA Small Business Innovation funding speeds up development of drone deliveries". https://www.sba.gov/success-story/sba-small-business-innovation-funding-speeds-development-drone-deliveries
+
+4. Crunchbase, "Empede Capital - Crunchbase Investor Profile & Investments", May 11, 2022. https://www.crunchbase.com/organization/empede-capital
+
+5. Startup Savant, "18 Hottest Drone Startups to Keep an Eye on in 2023", TRUiC Team, November 9, 2023. https://startupsavant.com/startups-to-watch/drone
+
+6. X Company, "Wing". https://x.company/projects/wing/
