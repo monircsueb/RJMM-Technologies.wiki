@@ -34,15 +34,26 @@ In 2012, Google’s parent company, Alphabet Inc., set out to explore the capabi
 Based on Wing’s business trajectory, we are able to develop objectives and key results for our business:
 
 ### Objective 1: Increase number of deliveries by 20%
+
 Key Results 1: Acquire more clients
+
 Key Results 2: Increase the speed and capacity of drones
+
 Key Results 3: Increase the number of drones
+
+
 ### Objective 2: Beat fastest real-world drone delivery time of 2 minutes and 47 seconds
+
 Key Result 1: Improve drone route optimization algorithms
+
 Key Result 2: Identify bottlenecks in delivery performance
+
 Key Result 3: Improve drone designs to increase maximum speeds
+
 ### Objective 3: Increase available range of deliverable items by 50%
+
 Key Result 1: Establish partnerships with 3 different commerce businesses within the target cities
+
 Key Result 2: Implement online feedback mechanisms to gather customer preferences and demands	
 
 
