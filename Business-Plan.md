@@ -16,7 +16,7 @@ The US Small Business Administration has an investment capital program that enab
 
 # Team
 ### Monir Ahmad
-Monir Ahmad currently works as an Embedded Software Developer at Vizio. Prior to pursuing his career as a software developer, he proudly served in the military from 2003 to 2014. Alongside his professional life, he is an avid drone enthusiast and holds a license 107 UV pilot certification. Additionally, Monir is a recipient of Fire-in-the-Guts award of the Navy SEALs Foundation for his outstanding service from 2003-2008. 
+Monir Ahmad currently works as an Embedded Software Developer at Vizio. Prior to pursuing his career as a software developer, he proudly served in the military from 2003 to 2014. Alongside his professional life, he is an avid drone enthusiast and holds a license 107 UV pilot certification.
 
 ### Rajvir Kaur
 Rajvir Kaur is a versatile and dedicated scholar whose academic journey reflects a profound commitment to education and diverse interests. Originally from India, she obtained a Bachelor's degree with a major in Physics, Chemistry, and Mathematics, providing a solid foundation for her intellectual pursuits. Subsequently, she earned a Master's degree in Physics from an esteemed institution in India before embarking on a new path by attaining an Associate degree in Computer Science from Ohlone College. Rajvir has also enriched her journey with valuable teaching experience in India, where she has imparted her knowledge and passion for the sciences to others. Currently, she is pursuing her Bachelor's degree in Computer Science at California State University, East Bay, showcasing her adaptability and relentless passion for knowledge acquisition across various disciplines.
