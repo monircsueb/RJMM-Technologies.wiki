@@ -58,7 +58,7 @@ Key Result 2: Implement online feedback mechanisms to gather customer preference
 
 
 # Slogan
-“From the sky to your door”
+“From the sky, to your door”
 
 ## Works Cited
 1. Gordon McKernan Injury Attorneys. "5 Delivery Truck Accident Statistics You Should Know", April 12, 2023. https://www.getgordon.com/blog/5-delivery-truck-accident-statistics-you-should-know/#:~:text=In%20the%20same%20period%2C%20crashes,1%2C082%20crashes%20and%2074%20fatalities.
